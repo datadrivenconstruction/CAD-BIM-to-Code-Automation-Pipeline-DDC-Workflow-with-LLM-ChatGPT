@@ -128,3 +128,7 @@ Visit 👉 [https://datadrivenconstruction.io](https://datadrivenconstruction.io
   <img src="https://datadrivenconstruction.io/wp-content/uploads/2023/07/DataDrivenConstruction-1-1.png" alt="DDC Logo" width="200"/>
   </a>
 </p>
+
+---
+
+**Company:** this project is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko. Contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
